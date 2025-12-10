@@ -1,0 +1,7 @@
+,Contract,Contract,InternetService,InternetService,MonthlyCharges,MonthlyCharges,PaymentMethod,PaymentMethod,TotalCharges,TotalCharges,contract_type_code,contract_type_code,has_internet_service,has_internet_service,id,id,is_multi_line_user,is_multi_line_user,monthly_charge_segment,monthly_charge_segment,tenure,tenure
+Churn,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes,No,Yes
+tenure_group,,,,,,,,,,,,,,,,,,,,,,
+Champion,196,13,196,13,196,13,196,13,196,13,196,13,196,13,196,13,196,13,196,13,196,13
+Loyal,169,33,169,33,169,33,169,33,169,33,169,33,169,33,169,33,169,33,169,33,169,33
+New,167,153,167,153,167,153,167,153,167,153,167,153,167,153,167,153,167,153,167,153,167,153
+Regular,212,57,212,57,212,57,212,57,212,57,212,57,212,57,212,57,212,57,212,57,212,57
